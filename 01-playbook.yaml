@@ -1,0 +1,7 @@
+- name: ping the server
+  hosts: local
+  connection: local
+  become: yes
+  tasks:
+  - name: ping
+    ansible.builtin.ping:
