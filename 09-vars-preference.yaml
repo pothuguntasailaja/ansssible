@@ -10,7 +10,7 @@
       prompt: "Enter the name"
       private: no  
   tasks:
-  - name: print the names
-    NAME: from task level
+  - name: testing the variables preferences
+      NAME: from task level
     ansible.builtin.debug:
       msg: "Name is: {{ NAME }}"  
