@@ -11,6 +11,6 @@
       private: no  
   tasks:
   - name: print the names
-    name: from task level
+      name: from task level
     ansible.builtin.debug:
       msg: "Name is: {{ name }}"  
