@@ -1,0 +1,20 @@
+- name: data types
+  hosts: local
+  connection: local
+  vars:
+    string_var: "This is a string"
+    integer_var: 42
+    float_var: 3.14
+    boolean_var: true
+    list_var:
+      - devops
+      - clous
+      - aws
+    dict_var:
+      cloud: aws
+      cm: ansible
+  tasks:
+  - name: print the data types
+    ansible.builtin.debug:
+      msg: "string name is: {{ string_var }}, integer name is: {{ integer_var }}, float name is: {{ float_var }}, boolean name is: {{ boolean_var }}, list name is: {{ list_var }}, dictionary name is: {{ dict_var }}"
+         
