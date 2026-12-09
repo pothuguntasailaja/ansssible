@@ -1,0 +1,16 @@
+- name: variables preferences
+  hosts: local
+  connection: local
+  vars:
+    name: from play level
+  vars_files:
+    - course.yaml
+  vars_prompt:
+    - name: "name"
+      prompt: "Enter the name"
+      private: no  
+  tasks:
+  - name: print the names
+    name: from task level
+    ansible.builtin.debug:
+      msg: "Name is: {{ name }}"  
