@@ -7,10 +7,11 @@
     - course.yaml
   vars_prompt:
     - name: "NAME"
-      prompt: "Enter the name"
-      private: no  
+      prompt: WHAT IS YOUR NAME?
+      private: false
   tasks:
   - name: testing the variables preferences
+    vars:
       NAME: from task level
     ansible.builtin.debug:
       msg: "Name is: {{ NAME }}"  
