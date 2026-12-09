@@ -6,9 +6,9 @@
   # vars_files:
   # - course.yaml
   vars_prompt:
-    - name: "NAME"
-      prompt: WHAT IS YOUR NAME?
-      private: false
+  - name: "NAME"
+    prompt: WHAT IS YOUR NAME?
+    private: false
   tasks:
   - name: testing the variables preferences
     # vars:
